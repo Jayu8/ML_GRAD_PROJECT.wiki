@@ -1,1 +1,1 @@
-NYU_TANDON    __INTRO_TO_ML__           COURSE_PROJECT
+<pre>   NYU       __INTRO_TO_ML__           COURSE_PROJECT
