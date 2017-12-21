@@ -8,7 +8,8 @@ for i in range(len(pred_models)):
 3. Minimize the log-loss function using the Constrained Optimization BY Linear Approximation (COBYLA) method to get the weights.
 [Scipy link](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fmin_cobyla.html)
 ```
-p = fmin_cobyla(logloss_blended_predictions, p0, args=(val_predictions, val_labels), cons=[min(p)>0], rhoend=1e-5)
+p = fmin_cobyla(logloss_blended_predictions, p0, args=(val_predictions, val_labels),\
+    cons=[min(p)>0], rhoend=1e-5)
 ```
 4. Ensembling, attach the weights to the prediction files obtained without cross validation (mode = submission) of each model and averaging the predictions to get the output.
 ```
